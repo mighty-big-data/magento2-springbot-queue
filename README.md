@@ -1,11 +1,14 @@
 [![GPL licensed](https://img.shields.io/badge/license-GPL-blue.svg)](https://raw.githubusercontent.com/springbot/magento2-queue/master/LICENSE.md)
 
 ## Mighty Big Data Edit
+[Original Repository]
+https://github.com/springboltgroup/magento2-queue
 
 * This fork aims to provide compatability upgrades with future PHP updates
 * No new features are planned
 * If the original module developer continues to develop the module, please use the original instead
 * To use this fork, please version 1.2.3
+
 
 
 ## Magento2 Job Queue
