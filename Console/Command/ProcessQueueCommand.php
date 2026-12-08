@@ -44,7 +44,7 @@ class ProcessQueueCommand extends Command
      * @param InputInterface $input
      * @param OutputInterface $output
      *
-     * @return string
+     * @return int
      */
     protected function execute(InputInterface $input, OutputInterface $output)
     {
@@ -68,6 +68,8 @@ class ProcessQueueCommand extends Command
             }
         }
 
-        return 1;
+        return $success === false
+            ? \Magento\Framework\Console\Cli::RETURN_FAILURE
+            : \Magento\Framework\Console\Cli::RETURN_SUCCESS;
     }
 }
